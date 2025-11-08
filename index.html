@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NexGlow Official</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background: linear-gradient(135deg, #05010d, #0b0020, #11003b);
+    background-size: 400% 400%;
+    animation: gradientShift 12s ease infinite;
+    overflow-x: hidden;
+  }
+  @keyframes gradientShift {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+  }
+  header {
+    text-align: center;
+    padding: 2rem;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+  }
+  .lang-toggle {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background: rgba(0,0,0,0.4);
+    border: 1px solid #00ffff;
+    color: #00ffff;
+    padding: 6px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  .product {
+    text-align: center;
+    padding: 30px;
+  }
+  .product img {
+    width: 280px;
+    border-radius: 25px;
+    box-shadow: 0 0 25px rgba(0,255,255,0.3);
+    transition: all 0.4s ease;
+  }
+  .product img:hover {
+    box-shadow: 0 0 40px rgba(0,255,255,0.8);
+    transform: scale(1.05);
+  }
+  h2 {
+    margin-top: 1.5rem;
+    font-size: 1.8rem;
+    color: #fff;
+  }
+  p {
+    color: #ccc;
+    font-size: 1rem;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  .price {
+    font-size: 1.6rem;
+    margin-top: 15px;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+  }
+  .buy-button {
+    margin-top: 25px;
+  }
+  footer {
+    text-align: center;
+    margin-top: 3rem;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: #888;
+  }
+</style>
+</head>
+<body>
+
+<header>NexGlow Official</header>
+
+<button class="lang-toggle" onclick="toggleLang()">EN / ES</button>
+
+<section class="product">
+  <img src="https://ae-pic-a1.aliexpress-media.com/kf/Sb037b1f7c6b94f15ae58d342c9af2bcbj.jpg_640x640Q90.jpg_.webp" alt="Lámpara táctil RGB recargable">
+  <h2 id="title">Lámpara Táctil RGB Recargable</h2>
+  <p id="desc">Ilumina tu espacio con estilo. Control táctil, batería recargable y efectos de luz RGB que transforman cualquier ambiente. Ideal para dormitorios, escritorios o decoración moderna.</p>
+  <div class="price">$25.99 USD</div>
+  <div class="buy-button">
+    <a href="https://nowpayments.io/payment/?iid=5818982772&source=button" target="_blank" rel="noreferrer noopener">
+      <img src="https://nowpayments.io/images/embeds/payment-button-black.svg" alt="Botón de pagos cripto, marca NOWPayments">
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>📧 nexglowofficial@gmail.com | 💬 WhatsApp: +53 55215448</p>
+</footer>
+
+<script>
+  const es = {
+    title: "Lámpara Táctil RGB Recargable",
+    desc: "Ilumina tu espacio con estilo. Control táctil, batería recargable y efectos de luz RGB que transforman cualquier ambiente. Ideal para dormitorios, escritorios o decoración moderna.",
+  };
+
+  const en = {
+    title: "Rechargeable RGB Touch Lamp",
+    desc: "Light up your space with style. Touch control, rechargeable battery and RGB lighting effects that transform any environment. Perfect for bedrooms, desks or modern decor.",
+  };
+
+  let currentLang = 'es';
+  function toggleLang() {
+    if (currentLang === 'es') {
+      document.getElementById('title').textContent = en.title;
+      document.getElementById('desc').textContent = en.desc;
+      currentLang = 'en';
+    } else {
+      document.getElementById('title').textContent = es.title;
+      document.getElementById('desc').textContent = es.desc;
+      currentLang = 'es';
+    }
+  }
+</script>
+
+</body>
+</html>
